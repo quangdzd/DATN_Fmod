@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{c41ae175-09ab-45d9-9b71-5751cc99ebe4}">
+		<property name="assetPath">
+			<value>DATN_Audio/SFX/Super Dialogue Audio Pack v1/Step 2 - Audio Files/8 - Death/Male/Alex Brodie/death_10_alex.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>2.8475510204081633</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{81e499c4-a165-4d03-9fa2-66b1b4f7d612}</destination>
+		</relationship>
+	</object>
+</objects>

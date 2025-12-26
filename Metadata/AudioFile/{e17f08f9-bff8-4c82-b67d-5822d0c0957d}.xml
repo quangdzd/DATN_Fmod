@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{e17f08f9-bff8-4c82-b67d-5822d0c0957d}">
+		<property name="assetPath">
+			<value>DATN_Audio/SFX/Super Dialogue Audio Pack v1/Step 2 - Audio Files/10 - Shouting/Male/Sean Lenhart/shouting_7_sean.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>1.876938775510204</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{81e499c4-a165-4d03-9fa2-66b1b4f7d612}</destination>
+		</relationship>
+	</object>
+</objects>

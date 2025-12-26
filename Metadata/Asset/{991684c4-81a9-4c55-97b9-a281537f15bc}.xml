@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{991684c4-81a9-4c55-97b9-a281537f15bc}">
+		<property name="assetPath">
+			<value>DATN_Audio/SFX/Super Dialogue Audio Pack v1/Step 2 - Audio Files/1 - Completion/Female/Meghan Christian/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{81e499c4-a165-4d03-9fa2-66b1b4f7d612}</destination>
+		</relationship>
+	</object>
+</objects>

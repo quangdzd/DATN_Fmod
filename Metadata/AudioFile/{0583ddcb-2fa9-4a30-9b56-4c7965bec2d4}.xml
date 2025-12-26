@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{0583ddcb-2fa9-4a30-9b56-4c7965bec2d4}">
+		<property name="assetPath">
+			<value>DATN_Audio/SFX/Super Dialogue Audio Pack v1/Step 2 - Audio Files/3 - Greeting/Male/Alex Brodie/greeting_10_alex.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.3729705215419501</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{81e499c4-a165-4d03-9fa2-66b1b4f7d612}</destination>
+		</relationship>
+	</object>
+</objects>

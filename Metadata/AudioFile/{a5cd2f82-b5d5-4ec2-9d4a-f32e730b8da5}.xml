@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{a5cd2f82-b5d5-4ec2-9d4a-f32e730b8da5}">
+		<property name="assetPath">
+			<value>DATN_Audio/SFX/Super Dialogue Audio Pack v1/Step 2 - Audio Files/5 - Refusal/Male/Sean Lenhart/refusal_7_sean.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.96875283446712013</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{81e499c4-a165-4d03-9fa2-66b1b4f7d612}</destination>
+		</relationship>
+	</object>
+</objects>
